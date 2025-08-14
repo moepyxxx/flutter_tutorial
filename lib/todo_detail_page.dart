@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_tutorial/todo_list_page.dart';
+import 'package:flutter_tutorial/todo_provider.dart';
 
 class TodoDetailPage extends StatelessWidget {
   final Todo todo;

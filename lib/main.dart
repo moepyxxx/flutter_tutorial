@@ -1,8 +1,15 @@
 import 'package:flutter/material.dart';
-import "poke_page.dart";
+import "package:provider/provider.dart";
+import "todo_list_page.dart";
+import "package:flutter_tutorial/todo_provider.dart";
 
 void main() {
-  runApp(const MyApp());
+  runApp(
+    ChangeNotifierProvider(
+      create: (context) => TodoProvider(),
+      child: const MyApp(),
+    ),
+  );
 }
 
 class MyApp extends StatelessWidget {
@@ -31,7 +38,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: PokemonPage(),
+      home: TodoListPage(),
     );
   }
 }
